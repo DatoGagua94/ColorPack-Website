@@ -1,0 +1,139 @@
+$text-color: white;
+
+@mixin flex-center($direction) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: $direction;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background:
+    linear-gradient(to bottom, #022639, #2d8fce, #0a4465),
+}
+
+.background-hero {
+  background: url(images/background/Frame\ 34667.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+header {
+  padding-top: 60px;
+  margin-inline: 300px;
+  color: $text-color;
+
+  .header-content {
+    @include flex-center(row);
+    justify-content: space-between;
+    backdrop-filter: blur(14.15px) brightness(76%);
+    padding: 16.62px;
+    border-radius: 25.6px;
+
+    nav {
+      @include flex-center(row);
+      gap: 16px;
+
+      a {
+        text-decoration: none;
+        color: $text-color;
+      }
+    }
+  }
+
+  .lang-contact {
+    @include flex-center(row);
+  }
+}
+
+.hero {
+  @include flex-center(row);
+  justify-content: space-between;
+  align-items: center;
+  color: $text-color;
+  height: 698px;
+
+  .see-more {
+    @include flex-center(column);
+    align-items: flex-start;
+    margin-left: 80px;
+    gap: 20px;
+  }
+
+  .carousel {
+    @include flex-center(column);
+    align-items: flex-end;
+    gap: 32px;
+    margin-right: 38px;
+
+    .carousel-dot {
+      width: 6px;
+      height: 6px;
+      background-color: white;
+      border-radius: 100%;
+    }
+
+    :nth-child(2) {
+      border: white;
+    }
+  }
+}
+
+.Services {
+  color: $text-color;
+  background-image: url(images/section-hero/Group.png);
+  background-color: #003049;
+
+  .logos {
+    @include flex-center(row);
+    justify-content: space-around;
+    padding-top: 36px;
+  }
+
+  .Services-text {
+    @include flex-center(column);
+    align-items: flex-start;
+    gap: 10px;
+    margin-inline: 80px;
+
+    hr {
+      color: #17c0eb;
+      width: 241px;
+      height: 8px;
+    }
+  }
+
+  .cards {
+    @include flex-center(column);
+    margin-inline: 10px;
+    gap: 16px;
+    margin-top: 47px;
+
+    .card {
+      @include flex-center(column);
+      align-items: flex-start;
+      box-shadow: 0px 0px 65px -5px #2d8fce inset;
+      backdrop-filter: blur(42px);
+      border-top: 6px solid #17c0eb;
+      border-bottom: 6px solid #17c0eb;
+      width: 864px;
+      height: 290px;
+      border-radius: 75px;
+      padding: 27px;
+      gap: 12px;
+    }
+  }
+}
+
+.background {
+    background: url(images/background/Frame\ 34667.png);
+    height: 1000px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
