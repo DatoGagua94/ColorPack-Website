@@ -58,13 +58,17 @@ header {
         }
       }
 
-      .contact {
+      .button-contact {
         background-color: white;
         border: none;
         height: 25px;
         width: 25px;
         border-radius: 100%;
         font-size: 15px;
+
+        &:hover {
+          cursor: pointer;
+        }
       }
     }
   }
@@ -85,6 +89,57 @@ header {
     align-items: flex-start;
     margin-left: 80px;
     gap: 20px;
+
+    h1 {
+      font-family: Mersad;
+      font-weight: 293;
+      font-style: Regular;
+      font-size: 54px;
+      line-height: 54.51px;
+      letter-spacing: 0%;
+      vertical-align: middle;
+      text-transform: capitalize;
+    }
+
+    p {
+      font-family: Mersad;
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 18px;
+      line-height: 26px;
+      letter-spacing: 0%;
+      vertical-align: middle;
+      width: 716px;
+      height: 52px;
+    }
+
+    button {
+      width: 152px;
+      height: 40px;
+      gap: 8px;
+      border-radius: 680.64px;
+      padding-top: 5.45px;
+      padding-right: 12px;
+      padding-bottom: 5.45px;
+      padding-left: 12px;
+      background-color: white;
+      border: none;
+    }
+
+    .see-more-arrow {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      bottom: 50px;
+      left: 120px;
+      background-color: black;
+      color: white;
+      width: 24px;
+      height: 24px;
+      border: none;
+      border-radius: 200px;
+    }
   }
 
   .carousel {
@@ -158,6 +213,9 @@ header {
 
       .card:nth-child(1) {
         z-index: 1;
+        background-image: url(images/partners/kochora_post3\ 2.png);
+        background-repeat: no-repeat;
+        background-position: 350px;
       }
 
       .card:nth-child(2) {
@@ -224,6 +282,21 @@ header {
     box-shadow: 0 0 24.9px 6px #2d8fce;
     grid-column: 2 / 4;
     grid-row: 1 / 4;
+    width: 714px;
+    height: 312px;
+
+    p {
+      padding-top: 30px;
+      width: 614px;
+      height: 312px;
+      font-family: Mersad;
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 18px;
+      line-height: 39px;
+      letter-spacing: 0%;
+      text-align: center;
+    }
   }
 
   .grid:nth-child(3) {
@@ -327,8 +400,6 @@ header {
   }
 }
 
-// QUESTIONS
-
 .questions {
   display: flex;
   flex-direction: column;
@@ -370,173 +441,189 @@ header {
 }
 
 footer {
-  width: 100%;
-  min-height: 700px;
-  padding: 35px 7%;
-  background: #064768;
+  padding-inline: 100px;
+  backdrop-filter: blur(100px);
   background-image: url(images/background/Group3.png);
+  background-repeat: no-repeat;
   background-size: cover;
-  background-position: center;
-  color: white;
-  position: relative;
-}
+  border-radius: 60px 60px 0 0;
+  padding-bottom: 200px;
+  padding-top: 26px;
 
-footer > img {
-  width: 45px;
-  margin-bottom: 25px;
-}
+  .footer-grid {
+    padding-top: 64px;
+    padding-bottom: 144px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
 
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: auto auto auto;
-  column-gap: 45px;
-  row-gap: 25px;
-}
+    .sign-up-email {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
 
-.sign-up-email {
-  grid-column: 1;
-  grid-row: 1;
-}
+      .input {
+        display: flex;
+        gap: 2px;
 
-.sign-up-email h2,
-.Contact h2 {
-  color: #00c3e5;
-  font-size: 18px;
-  margin-bottom: 12px;
-}
+        input {
+          width: 337px;
+          height: 44px;
+          gap: 10px;
+          border-radius: 16px;
+          padding-top: 10px;
+          padding-right: 16px;
+          padding-bottom: 10px;
+          padding-left: 16px;
+          border: none;
+          background-color: #022639;
+        }
 
-.sign-up-email p {
-  font-size: 12px;
-  margin-bottom: 10px;
-}
+        button {
+          width: 43px;
+          height: 44px;
+          border-radius: 16px;
+          border: none;
+          background-color: #022639;
+          color: $text-color;
 
-.sign-up-email input {
-  width: 80%;
-  padding: 10px;
-  border: none;
-  border-radius: 20px;
-  background: #00364f;
-  color: white;
-  width: 296px;
-  height: 40px;
-  gap: 10px;
-  border-radius: 16px;
-  padding-top: 10px;
-  padding-right: 16px;
-  padding-bottom: 10px;
-  padding-left: 16px;
+          &:hover {
+            cursor: pointer;
+          }
+        }
+      }
+    }
 
-}
+    .grid-1 {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      grid-column: 1;
+      color: $text-color;
 
-.sign-up-email button {
-  padding: 9px 12px;
-  border: none;
-  border-radius: 50%;
-  background: #00364f;
-  color: white;
-  cursor: pointer;
-  width: 40px;
-  height: 40px;
-  border-radius: 16px;
+      h2 {
+        color: #17c0eb;
+        font-family: Mersad;
+        font-weight: 800;
+        font-style: Extra Bold;
+        font-size: 32px;
+        line-height: 25.6px;
+        letter-spacing: -0.16px;
+        text-transform: capitalize;
+      }
 
-}
+      .social-media {
+        display: flex;
+        flex-direction: row;
+        gap: 24px;
 
-.social-media {
-  grid-column: 1;
-  grid-row: 2;
-  display: flex;
-  gap: 12px;
-  align-items: center;
-}
+        img {
+          width: 56px;
+          height: 56px;
+          gap: 11.67px;
+          border-radius: 58.33px;
+        }
+      }
 
-.social-media img {
-  width: 32px;
-  height: 32px;
-  object-fit: contain;
-}
+      .navigation {
+        display: flex;
+        flex-direction: column;
+        gap: 36px;
 
-.navigation {
-  grid-column: 1;
-  grid-row: 3;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
+        a {
+          text-decoration: none;
+          color: $text-color;
+          font-family: Mersad;
+          font-weight: 700;
+          font-style: Bold;
+          font-size: 44px;
+          line-height: 67.2px;
+          letter-spacing: 0px;
+          width: 209px;
+          height: 51px;
+        }
+      }
+    }
 
-.navigation h1 {
-  font-size: 23px;
-  font-weight: 500;
-  margin: 0;
-}
+    .Contact {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      grid-row: 1;
+      grid-column: 4;
 
-.Contact {
-  grid-column: 2;
-  grid-row: 1 / 4;
-}
+      h2 {
+        color: #17c0eb;
+        font-family: Mersad;
+        font-weight: 786;
+        font-style: Extra Bold;
+        font-size: 32px;
+        line-height: 25.6px;
+        letter-spacing: -0.16px;
+        text-transform: capitalize;
+      }
 
-.Contact h2 {
-  padding-bottom: 8px;
-}
+      p {
+        color: $text-color;
+        font-family: Mersad;
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 20px;
+        line-height: 30px;
+        letter-spacing: 0%;
+        text-transform: lowercase;
+      }
 
-.contact-flex {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 12px 0;
-}
+      .contact-flex {
+        display: flex;
+        gap: 10px;
+      }
+    }
+  }
 
-.contact-flex img {
-  width: 12px;
-  height: 12px;
-  object-fit: contain;
-}
-
-.contact-flex p {
-  font-size: 11px;
-  margin: 0;
-}
-
-.map {
-  width: 65%;
-  height: 200px;
-  object-fit: cover;
-  margin-top: 8px;
-  border-radius: 12px;
-}
-
-.footer-bottom {
-  display: flex;
-  justify-content: space-between;
-  width: 100%;
-
-  .NEWS {
+  .footer-bottom {
     display: flex;
-    align-items: center;
-    gap: 10px;
-  }
+    flex-direction: row;
+    justify-content: space-between;
 
-  .NEWS h1 {
-    color: #00b6bd;
-    font-size: 34px;
-    font-weight: 400;
-    line-height: 1.1;
-    margin: 0;
-  }
+    .NEWS {
+      h1 {
+        font-family: Mersad;
+        font-weight: 400;
+        font-style: Medium;
+        font-size: 88px;
+        line-height: 100%;
+        letter-spacing: -0.16px;
+        text-transform: uppercase;
+        color: #02a9b1;
+        width: 536px;
+        height: 202px;
+      }
 
-  .NEWS button {
-    width: 35px;
-    height: 35px;
-    border-radius: 50%;
-    border: 1px solid #00b6bd;
-    color: #00b6bd;
-    background: transparent;
-    cursor: pointer;
-  }
+      button {
+        position: relative;
+        left: 300px;
+        bottom: 110px;
+        background: transparent;
+        border: #02a9b1 1px solid;
+        width: 86px;
+        height: 88px;
+        border-radius: 114px;
+        border-width: 1.2px;
+        font-size: 30px;
+        color: $text-color;
 
-  .news-images {
-    display: flex;
-    gap: 10px;
-    border-radius: 12px;
+        &:hover {
+          cursor: pointer;
+        }
+      }
+    }
+
+    .news-images {
+      img {
+        width: 324.5px;
+        height: 286px;
+        border-radius: 12px;
+      }
+    }
   }
 }
